@@ -1,0 +1,14 @@
+{
+    "name": "cherry-pick-multi-testing-qa",
+    "version": "1.0.0",
+    "type": "commonjs",
+    "scripts": {
+        "test": "jest"
+    },
+    "dependencies": {
+        "@supabase/supabase-js": "^2.39.0"
+    },
+    "devDependencies": {
+        "jest": "^29.0.0"
+    }
+}

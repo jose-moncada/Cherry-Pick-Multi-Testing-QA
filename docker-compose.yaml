@@ -1,0 +1,12 @@
+services:
+  testing-app:
+    build: .
+    container_name: sena_testing_qa_container
+    volumes:
+      - .:/app
+      - /app/node_modules
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    stdin_open: true
+    tty: true
